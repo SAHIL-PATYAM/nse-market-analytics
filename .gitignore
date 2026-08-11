@@ -3,3 +3,5 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 notebooks/*.ipynb
+sql/nse_market_analytics/
+*.ibd
